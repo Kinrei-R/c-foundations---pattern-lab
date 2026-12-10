@@ -1,0 +1,8 @@
+{
+  "name": "C Foundations & Pattern Lab",
+  "description": "An interactive step-by-step C programming tutor covering variables, data types, operators, type conversion, and nested-loop star patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
